@@ -1,15 +1,21 @@
-# State (2026-11-24)
+# State (2026-12-04)
 
 ## Branch
-- main: pushed. Live: one Resume link: the master PDF from the private `resume` repo (warns and uses
-  data/Shlok_Vaishnav_Resume.pdf, phone-free, if the download fails), Projects (Ghostdesk, Pitchvision,
-  Pitwall; data/projects.json; no tools line), Publications (FIDES, CITS 2026), ISRO removed.
-- Look: space between entries (--entry-line none), one line under each section header row
-  (--heading-line), one central text block: descriptions left, bio and role justified, lines fill the column
-  (--text-wrap: wrap); dates at the right.
-- check.sh passes (54 tests).
+- main. The owner approved a commit and push of these changes on 2026-12-04.
+
+## Changed
+- Profile, bio and metadata prioritise agentic AI and autonomous systems. Quantitative modelling remains a broader interest.
+- The owner requested shorter descriptions. The About text has 41 words; the Bull Agritech entry has 63 words.
+- Bull Agritech now covers AI agents, evaluation, CRM automation and contributions across Koshi.
+- The undocumented accuracy comparison is omitted. The confirmed evaluation scale is 86 product packs.
+- The social card matches the role line. The phone-free master resume fallback contains the corrected experience.
+- Layout, CSS, fonts, projects, leadership, research questions and publication content are unchanged.
+
+## Validation
+- check.sh passes all 54 tests, the build and the internal-link check. Nine JavaScript files pass syntax checks.
+- Browser checks passed at 1440, 768, 390 and 320 pixels without horizontal overflow or console errors.
+- Social image is 1200 by 630 pixels. Resume is two pages; unrelated PDF text is unchanged.
 
 ## Next
-- RESUME_TOKEN holds an invalid value ("Bad credentials"): the owner sets a real fine-grained
-  token (Contents read/write on resume + this repo) in both repos.
-- Re-render assets/social.png on a machine with Chrome (role line changed).
+- The authorised push triggers the existing GitHub Pages deployment workflow.
+- The prior resume-token warning remains unverified. Check workflow credentials before a later deployment.

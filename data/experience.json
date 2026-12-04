@@ -7,7 +7,7 @@
         "title": "Software Engineering Intern",
         "start": "2026-04",
         "end": "2026-09",
-        "summary": "Applied machine learning for the agricultural commodity markets of Gujarat. I built XGBoost price-forecasting models for non-perishable commodities that beat a seasonal-naive baseline by 40% on held-out seasons, and procurement-timing signals from price z-scores and crop-arrival data across 20 collection centers. I also shipped a daily pipeline over 200+ commodity-market pairs and backtested weather-driven supply-shock indicators on five seasons, to flag procurement risk early."
+        "summary": "Contributed to three LangGraph AI agents for Gujarati posters, catalogue extraction and shop logos, with OCR-guided correction and human approval. Built automated evaluations on 86 product packs and contributed to CRM workflows for duplicates, stalled or at-risk leads, and unusual field activity. My Koshi work spanned the mobile app, backend and admin platform, from requirements through internal releases on Google Play and TestFlight."
       }
     ]
   }
